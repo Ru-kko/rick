@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: #333333;
+  --foreground: #e3dede;
+  --minion: #f0e14a;
+  --kobi: #e89ac7;
+  --bistre: #44281d;
+  --android: #97ce4c;
+  --moonstone: #3babc156; 
+  --yankees-blue: #12353E; 
+}
+
+.shadow {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-minion: var(--minion);
+  --color-kobi: var(--kobi);
+  --color-bistre: var(--bistre);
+  --color-android: var(--android);
+  --color-moonstone: var(--moonstone);
+  --color-yankees-blue: var(--yankees-blue);
+}
